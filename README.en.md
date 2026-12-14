@@ -4,9 +4,7 @@
 
 Coursework and practical case studies in data analysis, data visualization and relational database modeling, associated with Unimed-BH and Digital Innovation One (DIO).
 
-## Case studies
-
-### AdventureWorks | Exploratory sales analysis
+## AdventureWorks | Exploratory sales analysis
 
 Analysis of 904 records and 16 original columns using Python, Pandas and Matplotlib. The notebook calculates revenue, costs, profit and shipping times, aggregates metrics by product, brand and period, checks missing values and identifies outliers.
 
@@ -21,13 +19,13 @@ Monetary values are expressed in the original educational dataset units.
 
 [Analysis notebook](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Aula7_Analise_Exploratoria.ipynb) | [Dataset](Cusro_Python_Pandas_Digital_Innovation-master/datasets/AdventureWorks.xlsx)
 
-### Regional sales analysis
+## Regional sales analysis
 
 Consolidation of five spreadsheets covering Aracaju, Fortaleza, Natal, Recife and Salvador, with data type conversion, missing-value handling, revenue calculation and visualization by city and period.
 
 [Visualization notebook](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Pandas_Aula6_Visualizacao.ipynb)
 
-### Relational database modeling
+## Relational database modeling
 
 [MySQL Workbench model](Unimed_MySQL_WorkBench/Unimed.mwb).
 
