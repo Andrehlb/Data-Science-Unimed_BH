@@ -1,12 +1,8 @@
 # Data Science | Unimed-BH & DIO
 
-[Português](#português) | [English](#english)
-
-## Português
+PT-BR | [EN](README.en.md)
 
 Repositório de estudos e projetos práticos associados à formação em Data Science da Unimed-BH e Digital Innovation One (DIO). Reúne exercícios de programação, análise exploratória de dados (EDA), tratamento de bases tabulares, visualização de indicadores de negócio e modelagem relacional.
-
-Os notebooks do curso são materiais educacionais e estudos de caso, não projetos profissionais independentes nem análises de dados internos da Unimed-BH.
 
 ## Projetos práticos e estudos de caso
 
@@ -27,7 +23,7 @@ Os notebooks do curso são materiais educacionais e estudos de caso, não projet
 | Lucro total | 3.497.823,09 |
 | Tempo médio de envio por marca | 8,47 a 8,66 dias |
 
-Valores monetários na unidade da base original. São resultados do exercício, não ganhos financeiros gerados para uma empresa.
+Valores monetários expressos na unidade da base didática original.
 
 **Evidência:** [Notebook de análise exploratória](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Aula7_Analise_Exploratoria.ipynb) | [Dataset AdventureWorks](Cusro_Python_Pandas_Digital_Innovation-master/datasets/AdventureWorks.xlsx).
 
@@ -45,7 +41,7 @@ O notebook também contém código para exportação dos dados tratados em CSV e
 
 ### 3. Modelagem relacional | MySQL Workbench
 
-Artefato de modelagem de banco de dados relacional em formato `.mwb`, acompanhado de arquivo de backup. O modelo pode ser aberto no MySQL Workbench para inspeção. Não há comprovação de implantação do banco ou execução de consultas SQL no arquivo de documentação principal.
+Artefato de modelagem de banco de dados relacional em formato `.mwb`, acompanhado de arquivo de backup. O modelo pode ser aberto no MySQL Workbench para inspeção.
 
 **Evidência:** [Modelo Unimed.mwb](Unimed_MySQL_WorkBench/Unimed.mwb).
 
@@ -92,18 +88,8 @@ jupyter notebook
 
 Abra os notebooks na pasta indicada acima. Para execução local, ajuste os caminhos dos datasets e substitua chamadas específicas do Google Colab, como `files.upload()`. Alguns exemplos antigos podem exigir adaptação para versões recentes de Pandas e Matplotlib. A execução integral não foi validada nesta revisão documental.
 
-## English
-
-Educational repository containing Data Science coursework and hands-on case studies associated with Unimed-BH and Digital Innovation One (DIO).
-
-The AdventureWorks exploratory sales analysis covers 904 records, calculating revenue, costs, profit and shipping time. A second case study combines five regional sales spreadsheets, handles missing values and visualizes business indicators. A MySQL Workbench model is also included.
-
-Core technologies: Python, Pandas, Matplotlib, Jupyter Notebook, Google Colab, Excel, CSV and MySQL Workbench. The figures are educational dataset results, not verified business savings or professional deployments.
-
-See the linked notebooks and datasets in the Portuguese section for reproducible source material.
-
-## Créditos / Credits
+## Créditos
 
 André Luiz Barbosa | [GitHub](https://github.com/Andrehlb) | [LinkedIn](https://www.linkedin.com/in/andrehlb/)
 
-Materiais educacionais do curso de Python e Pandas da Digital Innovation One (DIO), preservados com sua identificação original. A organização deste repositório não implica autoria exclusiva dos materiais didáticos.
+Materiais educacionais do curso de Python e Pandas da Digital Innovation One (DIO), preservados com sua identificação original.
