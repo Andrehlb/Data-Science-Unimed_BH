@@ -14,7 +14,13 @@ docker compose run --rm loader
 
 Abra http://localhost:3000 e configure a conta administrativa local. Adicione PostgreSQL como fonte de dados: host `postgres`, porta `5432`, banco `analytics`, usuário `analytics`, senha definida em `.env`. Aguarde a sincronização do esquema.
 
-Crie perguntas SQL usando [queries.sql](queries.sql) ou execute o script de configuração descrito abaixo após cadastrar a fonte.
+Após cadastrar a fonte, execute na pasta `bi`:
+
+```bash
+python3 create_dashboard.py
+```
+
+O script solicita as credenciais da conta local e o ID da fonte, cria oito perguntas SQL e monta o dashboard. Execute uma vez para evitar duplicatas. A compatibilidade da API ainda precisa ser validada na instância local; se necessário, crie as perguntas manualmente usando [queries.sql](queries.sql).
 
 ## Indicadores esperados
 
