@@ -1,0 +1,1 @@
+{"status": "passed", "browser": "Chrome via Playwright", "screenshots": ["assets/metabase/executive-overview.png", "assets/metabase/filtered-2009-fabrikam.png"], "filter_ui_verified": "2009 / Fabrikam profit 1.034.091,35"}

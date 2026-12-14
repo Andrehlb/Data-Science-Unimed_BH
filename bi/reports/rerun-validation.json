@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-12-14T21:14:27.821632+00:00",
+  "load_successful_runs": 2,
+  "dashboard_successful_runs": 3,
+  "records_after_reload": 904,
+  "managed_collections": 1,
+  "managed_databases": 1,
+  "managed_dashboards": 1,
+  "dashboard_id": 2,
+  "saved_questions": 8,
+  "dashboard_cards": 8,
+  "card_ids": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ]
+}

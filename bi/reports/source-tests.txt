@@ -1,0 +1,15 @@
+test_existing_installation_skips_setup_even_with_stale_token (test_metabase_api.SetupTests) ... ok
+test_new_installation_sets_up_and_logs_in (test_metabase_api.SetupTests) ... ok
+test_non_authentication_error_does_not_trigger_setup (test_metabase_api.SetupTests) ... ok
+test_duplicate_rows (test_source.SourceTests) ... ok
+test_financial_reconciliation (test_source.SourceTests) ... ok
+test_fractional_quantity (test_source.SourceTests) ... ok
+test_missing_required_value (test_source.SourceTests) ... ok
+test_reference_totals_even_when_identity_holds (test_source.SourceTests) ... ok
+test_revenue_identity (test_source.SourceTests) ... ok
+test_shipping_precedes_sale (test_source.SourceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.486s
+
+OK

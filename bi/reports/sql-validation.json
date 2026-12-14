@@ -1,0 +1,500 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-12-14T21:13:43.533786+00:00",
+  "source_sha256": "2752ba667c46e3f927f19ec0ec8f465e57237442b0a19e32f7fb2813eaaf5896",
+  "source_rows_equal_database": true,
+  "read_only_metabase_user": true,
+  "sql_queries_passed": 9,
+  "records": 904,
+  "revenue": "5984606.14",
+  "cost": "2486783.05",
+  "profit": "3497823.09",
+  "query_results": {
+    "executive_kpis": [
+      {
+        "records": 904,
+        "revenue": "5984606.1426",
+        "cost": "2486783.0500",
+        "profit": "3497823.0926",
+        "margin": "58.45"
+      }
+    ],
+    "monthly_performance": [
+      {
+        "month": "2008-01-01",
+        "revenue": "123462.8000",
+        "cost": "50829.3600",
+        "profit": "72633.4400"
+      },
+      {
+        "month": "2008-02-01",
+        "revenue": "243869.0800",
+        "cost": "104912.1900",
+        "profit": "138956.8900"
+      },
+      {
+        "month": "2008-03-01",
+        "revenue": "163266.5600",
+        "cost": "62620.2400",
+        "profit": "100646.3200"
+      },
+      {
+        "month": "2008-04-01",
+        "revenue": "175243.6400",
+        "cost": "64927.0900",
+        "profit": "110316.5500"
+      },
+      {
+        "month": "2008-05-01",
+        "revenue": "341635.9200",
+        "cost": "121868.9800",
+        "profit": "219766.9400"
+      },
+      {
+        "month": "2008-06-01",
+        "revenue": "498775.5360",
+        "cost": "186291.1700",
+        "profit": "312484.3660"
+      },
+      {
+        "month": "2008-07-01",
+        "revenue": "267605.6000",
+        "cost": "101887.9700",
+        "profit": "165717.6300"
+      },
+      {
+        "month": "2008-08-01",
+        "revenue": "160050.5190",
+        "cost": "63026.4100",
+        "profit": "97024.1090"
+      },
+      {
+        "month": "2008-09-01",
+        "revenue": "263869.9080",
+        "cost": "103245.4800",
+        "profit": "160624.4280"
+      },
+      {
+        "month": "2008-10-01",
+        "revenue": "311343.8720",
+        "cost": "116557.5000",
+        "profit": "194786.3720"
+      },
+      {
+        "month": "2008-11-01",
+        "revenue": "253943.6580",
+        "cost": "116140.9100",
+        "profit": "137802.7480"
+      },
+      {
+        "month": "2008-12-01",
+        "revenue": "384540.5580",
+        "cost": "175222.6400",
+        "profit": "209317.9180"
+      },
+      {
+        "month": "2009-01-01",
+        "revenue": "236783.5120",
+        "cost": "106064.4700",
+        "profit": "130719.0420"
+      },
+      {
+        "month": "2009-02-01",
+        "revenue": "323443.6436",
+        "cost": "144214.7200",
+        "profit": "179228.9236"
+      },
+      {
+        "month": "2009-03-01",
+        "revenue": "264427.9440",
+        "cost": "116889.6900",
+        "profit": "147538.2540"
+      },
+      {
+        "month": "2009-04-01",
+        "revenue": "113126.8160",
+        "cost": "46772.4300",
+        "profit": "66354.3860"
+      },
+      {
+        "month": "2009-05-01",
+        "revenue": "151306.8000",
+        "cost": "60766.8000",
+        "profit": "90540.0000"
+      },
+      {
+        "month": "2009-06-01",
+        "revenue": "341204.2800",
+        "cost": "140893.8700",
+        "profit": "200310.4100"
+      },
+      {
+        "month": "2009-07-01",
+        "revenue": "379725.7200",
+        "cost": "152591.2100",
+        "profit": "227134.5100"
+      },
+      {
+        "month": "2009-08-01",
+        "revenue": "82526.0400",
+        "cost": "35769.6200",
+        "profit": "46756.4200"
+      },
+      {
+        "month": "2009-09-01",
+        "revenue": "146069.4240",
+        "cost": "62116.8000",
+        "profit": "83952.6240"
+      },
+      {
+        "month": "2009-10-01",
+        "revenue": "229887.7520",
+        "cost": "99209.7000",
+        "profit": "130678.0520"
+      },
+      {
+        "month": "2009-11-01",
+        "revenue": "255025.4060",
+        "cost": "122823.1800",
+        "profit": "132202.2260"
+      },
+      {
+        "month": "2009-12-01",
+        "revenue": "273471.1540",
+        "cost": "131140.6200",
+        "profit": "142330.5340"
+      }
+    ],
+    "annual_change": [
+      {
+        "year": 2008,
+        "profit": "1920077.7110",
+        "previous_profit": null,
+        "change_pct": null
+      },
+      {
+        "year": 2009,
+        "profit": "1577745.3816",
+        "previous_profit": "1920077.7110",
+        "change_pct": "-17.83"
+      }
+    ],
+    "brand_contribution": [
+      {
+        "brand": "Fabrikam",
+        "profit": "2591111.9000",
+        "share_pct": "74.08"
+      },
+      {
+        "brand": "Adventure Works",
+        "profit": "712036.2400",
+        "share_pct": "20.36"
+      },
+      {
+        "brand": "Contoso",
+        "profit": "194674.9526",
+        "share_pct": "5.57"
+      }
+    ],
+    "above_average_products": [
+      {
+        "product": "Fabrikam Trendsetter 2/3'' 17mm X100 Grey",
+        "profit": "608098.9700"
+      },
+      {
+        "product": "Fabrikam Trendsetter 2/3'' 17mm X100 Black",
+        "profit": "520733.8600"
+      },
+      {
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 Black",
+        "profit": "507214.2300"
+      },
+      {
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 Grey",
+        "profit": "501926.5000"
+      },
+      {
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 White",
+        "profit": "453138.3400"
+      }
+    ],
+    "product_brand_join": [
+      {
+        "product_id": 1203,
+        "product": "Fabrikam Trendsetter 2/3'' 17mm X100 Grey",
+        "brand": "Fabrikam",
+        "units": "1087",
+        "profit": "608098.9700"
+      },
+      {
+        "product_id": 1155,
+        "product": "Fabrikam Trendsetter 2/3'' 17mm X100 Black",
+        "brand": "Fabrikam",
+        "units": "926",
+        "profit": "520733.8600"
+      },
+      {
+        "product_id": 1226,
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 Black",
+        "brand": "Fabrikam",
+        "units": "884",
+        "profit": "507214.2300"
+      },
+      {
+        "product_id": 1202,
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 Grey",
+        "brand": "Fabrikam",
+        "units": "845",
+        "profit": "501926.5000"
+      },
+      {
+        "product_id": 1178,
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 White",
+        "brand": "Fabrikam",
+        "units": "789",
+        "profit": "453138.3400"
+      },
+      {
+        "product_id": 366,
+        "product": "Adventure Works Laptop15.4W M1548 Black",
+        "brand": "Adventure Works",
+        "units": "1089",
+        "profit": "367185.5600"
+      },
+      {
+        "product_id": 384,
+        "product": "Adventure Works Laptop15.4W M1548 Red",
+        "brand": "Adventure Works",
+        "units": "1047",
+        "profit": "344850.6800"
+      },
+      {
+        "product_id": 2496,
+        "product": "Headphone Adapter for Contoso Phone E130 Silver",
+        "brand": "Contoso",
+        "units": "25232",
+        "profit": "98160.5018"
+      },
+      {
+        "product_id": 2497,
+        "product": "Headphone Adapter for Contoso Phone E130 White",
+        "brand": "Contoso",
+        "units": "25008",
+        "profit": "96514.4508"
+      }
+    ],
+    "product_ranking": [
+      {
+        "brand": "Adventure Works",
+        "product": "Adventure Works Laptop15.4W M1548 Black",
+        "profit": "367185.5600",
+        "brand_rank": 1,
+        "profit_share_pct": "10.50"
+      },
+      {
+        "brand": "Adventure Works",
+        "product": "Adventure Works Laptop15.4W M1548 Red",
+        "profit": "344850.6800",
+        "brand_rank": 2,
+        "profit_share_pct": "9.86"
+      },
+      {
+        "brand": "Contoso",
+        "product": "Headphone Adapter for Contoso Phone E130 Silver",
+        "profit": "98160.5018",
+        "brand_rank": 1,
+        "profit_share_pct": "2.81"
+      },
+      {
+        "brand": "Contoso",
+        "product": "Headphone Adapter for Contoso Phone E130 White",
+        "profit": "96514.4508",
+        "brand_rank": 2,
+        "profit_share_pct": "2.76"
+      },
+      {
+        "brand": "Fabrikam",
+        "product": "Fabrikam Trendsetter 2/3'' 17mm X100 Grey",
+        "profit": "608098.9700",
+        "brand_rank": 1,
+        "profit_share_pct": "17.39"
+      },
+      {
+        "brand": "Fabrikam",
+        "product": "Fabrikam Trendsetter 2/3'' 17mm X100 Black",
+        "profit": "520733.8600",
+        "brand_rank": 2,
+        "profit_share_pct": "14.89"
+      },
+      {
+        "brand": "Fabrikam",
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 Black",
+        "profit": "507214.2300",
+        "brand_rank": 3,
+        "profit_share_pct": "14.50"
+      },
+      {
+        "brand": "Fabrikam",
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 Grey",
+        "profit": "501926.5000",
+        "brand_rank": 4,
+        "profit_share_pct": "14.35"
+      },
+      {
+        "brand": "Fabrikam",
+        "product": "Fabrikam Trendsetter 1/3'' 8.5mm X200 White",
+        "profit": "453138.3400",
+        "brand_rank": 5,
+        "profit_share_pct": "12.95"
+      }
+    ],
+    "cumulative_profit": [
+      {
+        "month": "2008-01-01",
+        "profit": "72633.4400",
+        "cumulative_profit": "72633.4400"
+      },
+      {
+        "month": "2008-02-01",
+        "profit": "138956.8900",
+        "cumulative_profit": "211590.3300"
+      },
+      {
+        "month": "2008-03-01",
+        "profit": "100646.3200",
+        "cumulative_profit": "312236.6500"
+      },
+      {
+        "month": "2008-04-01",
+        "profit": "110316.5500",
+        "cumulative_profit": "422553.2000"
+      },
+      {
+        "month": "2008-05-01",
+        "profit": "219766.9400",
+        "cumulative_profit": "642320.1400"
+      },
+      {
+        "month": "2008-06-01",
+        "profit": "312484.3660",
+        "cumulative_profit": "954804.5060"
+      },
+      {
+        "month": "2008-07-01",
+        "profit": "165717.6300",
+        "cumulative_profit": "1120522.1360"
+      },
+      {
+        "month": "2008-08-01",
+        "profit": "97024.1090",
+        "cumulative_profit": "1217546.2450"
+      },
+      {
+        "month": "2008-09-01",
+        "profit": "160624.4280",
+        "cumulative_profit": "1378170.6730"
+      },
+      {
+        "month": "2008-10-01",
+        "profit": "194786.3720",
+        "cumulative_profit": "1572957.0450"
+      },
+      {
+        "month": "2008-11-01",
+        "profit": "137802.7480",
+        "cumulative_profit": "1710759.7930"
+      },
+      {
+        "month": "2008-12-01",
+        "profit": "209317.9180",
+        "cumulative_profit": "1920077.7110"
+      },
+      {
+        "month": "2009-01-01",
+        "profit": "130719.0420",
+        "cumulative_profit": "2050796.7530"
+      },
+      {
+        "month": "2009-02-01",
+        "profit": "179228.9236",
+        "cumulative_profit": "2230025.6766"
+      },
+      {
+        "month": "2009-03-01",
+        "profit": "147538.2540",
+        "cumulative_profit": "2377563.9306"
+      },
+      {
+        "month": "2009-04-01",
+        "profit": "66354.3860",
+        "cumulative_profit": "2443918.3166"
+      },
+      {
+        "month": "2009-05-01",
+        "profit": "90540.0000",
+        "cumulative_profit": "2534458.3166"
+      },
+      {
+        "month": "2009-06-01",
+        "profit": "200310.4100",
+        "cumulative_profit": "2734768.7266"
+      },
+      {
+        "month": "2009-07-01",
+        "profit": "227134.5100",
+        "cumulative_profit": "2961903.2366"
+      },
+      {
+        "month": "2009-08-01",
+        "profit": "46756.4200",
+        "cumulative_profit": "3008659.6566"
+      },
+      {
+        "month": "2009-09-01",
+        "profit": "83952.6240",
+        "cumulative_profit": "3092612.2806"
+      },
+      {
+        "month": "2009-10-01",
+        "profit": "130678.0520",
+        "cumulative_profit": "3223290.3326"
+      },
+      {
+        "month": "2009-11-01",
+        "profit": "132202.2260",
+        "cumulative_profit": "3355492.5586"
+      },
+      {
+        "month": "2009-12-01",
+        "profit": "142330.5340",
+        "cumulative_profit": "3497823.0926"
+      }
+    ],
+    "shipping_performance": [
+      {
+        "brand": "Adventure Works",
+        "records": 238,
+        "avg_days": "8.66",
+        "min_days": 4,
+        "max_days": 20,
+        "over_10_days": 83
+      },
+      {
+        "brand": "Contoso",
+        "records": 172,
+        "avg_days": "8.47",
+        "min_days": 4,
+        "max_days": 13,
+        "over_10_days": 57
+      },
+      {
+        "brand": "Fabrikam",
+        "records": 494,
+        "avg_days": "8.51",
+        "min_days": 4,
+        "max_days": 13,
+        "over_10_days": 161
+      }
+    ]
+  }
+}

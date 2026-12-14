@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "timestamp_utc": "2026-12-14T21:13:59.544376+00:00",
+  "dashboard_id": 2,
+  "card_count": 8,
+  "filter_count": 2,
+  "filtered_card_executions": 56,
+  "checks": [
+    {
+      "year": null,
+      "brand": null,
+      "cards_passed": 8,
+      "kpis": [
+        5984606.1426,
+        2486783.05,
+        3497823.0926,
+        58.45
+      ]
+    },
+    {
+      "year": 2008,
+      "brand": null,
+      "cards_passed": 8,
+      "kpis": [
+        3187607.651,
+        1267529.94,
+        1920077.711,
+        60.24
+      ]
+    },
+    {
+      "year": 2009,
+      "brand": null,
+      "cards_passed": 8,
+      "kpis": [
+        2796998.4916,
+        1219253.11,
+        1577745.3816,
+        56.41
+      ]
+    },
+    {
+      "year": null,
+      "brand": "Fabrikam",
+      "cards_passed": 8,
+      "kpis": [
+        4077606.47,
+        1486494.57,
+        2591111.9,
+        63.54
+      ]
+    },
+    {
+      "year": 2009,
+      "brand": "Fabrikam",
+      "cards_passed": 8,
+      "kpis": [
+        1644048.59,
+        609957.24,
+        1034091.35,
+        62.9
+      ]
+    },
+    {
+      "year": 2008,
+      "brand": "Contoso",
+      "cards_passed": 8,
+      "kpis": [
+        130897.971,
+        74481.97,
+        56416.001,
+        43.1
+      ]
+    },
+    {
+      "year": 1999,
+      "brand": null,
+      "cards_passed": 8,
+      "kpis": [
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}
