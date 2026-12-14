@@ -4,15 +4,13 @@ PT-BR | [EN](README.en.md)
 
 Repositório de estudos e projetos práticos associados à formação em Data Science da Unimed-BH e Digital Innovation One (DIO). Reúne exercícios de programação, análise exploratória de dados (EDA), tratamento de bases tabulares, visualização de indicadores de negócio e modelagem relacional.
 
-## Projetos práticos e estudos de caso
+## AdventureWorks | Análise exploratória de vendas
 
-### 1. AdventureWorks | Análise exploratória de vendas
+Análise exploratória de transações comerciais com foco em receitas, custos, lucros e prazos de envio.
 
-**Contexto:** análise de uma base didática de transações comerciais para compreender receitas, custos, lucros e prazos de envio.
+O processamento inclui leitura de planilhas Excel com Pandas, inspeção de tipos de dados e valores ausentes, cálculo de custos e lucros, agregação por ano, marca e produto, visualização de tendências e identificação de outliers no tempo de envio.
 
-**Ação:** leitura de planilha Excel com Pandas, inspeção dos tipos de dados e valores ausentes, cálculo de custo e lucro, agregação por ano, marca e produto, visualização de tendências e identificação de valores atípicos no tempo de envio.
-
-**Resultados registrados no notebook:**
+### Indicadores de vendas e logística
 
 | Indicador | Resultado |
 | --- | ---: |
@@ -25,25 +23,25 @@ Repositório de estudos e projetos práticos associados à formação em Data Sc
 
 Valores monetários expressos na unidade da base didática original.
 
-**Evidência:** [Notebook de análise exploratória](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Aula7_Analise_Exploratoria.ipynb) | [Dataset AdventureWorks](Cusro_Python_Pandas_Digital_Innovation-master/datasets/AdventureWorks.xlsx).
+[Notebook de análise exploratória](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Aula7_Analise_Exploratoria.ipynb) | [Dataset AdventureWorks](Cusro_Python_Pandas_Digital_Innovation-master/datasets/AdventureWorks.xlsx).
 
 O notebook também contém código para exportação dos dados tratados em CSV e gráficos de barras, séries temporais, histogramas e boxplots.
 
-### 2. Consolidação e visualização de vendas regionais
+## Consolidação e visualização de vendas regionais
 
-**Contexto:** cinco planilhas de vendas referentes a Aracaju, Fortaleza, Natal, Recife e Salvador.
+Consolidação de cinco bases de vendas referentes a Aracaju, Fortaleza, Natal, Recife e Salvador.
 
-**Ação:** integração das bases com `pd.concat`, conversão de tipos, exercícios de tratamento de valores ausentes, cálculo de receitas, agrupamento por cidade e período e criação de gráficos com Pandas e Matplotlib.
+As bases são integradas com `pd.concat`, com conversão de tipos, tratamento de valores ausentes, cálculo de receitas, agrupamento por cidade e período e visualização com Pandas e Matplotlib.
 
-**Resultado:** fluxo analítico que reúne cinco fontes tabulares e apresenta indicadores de vendas e receitas por localização e período.
+O fluxo analítico apresenta indicadores de vendas e receitas por localização e período.
 
-**Evidência:** [Notebook de visualização](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Pandas_Aula6_Visualizacao.ipynb) | [Bases de dados](Cusro_Python_Pandas_Digital_Innovation-master/datasets/).
+[Notebook de visualização](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Pandas_Aula6_Visualizacao.ipynb) | [Bases de dados](Cusro_Python_Pandas_Digital_Innovation-master/datasets/).
 
-### 3. Modelagem relacional | MySQL Workbench
+## Modelagem relacional | MySQL Workbench
 
 Artefato de modelagem de banco de dados relacional em formato `.mwb`, acompanhado de arquivo de backup. O modelo pode ser aberto no MySQL Workbench para inspeção.
 
-**Evidência:** [Modelo Unimed.mwb](Unimed_MySQL_WorkBench/Unimed.mwb).
+[Modelo Unimed.mwb](Unimed_MySQL_WorkBench/Unimed.mwb).
 
 ## Tecnologias e competências
 
@@ -72,7 +70,8 @@ Data-Science-Unimed_BH/
 ├── Unimed_BH/Python/
 ├── Unimed_MySQL_WorkBench/
 ├── assets/
-└── README.md
+├── README.md
+└── README.en.md
 ```
 
 ## Como explorar os notebooks
@@ -86,7 +85,7 @@ python -m pip install pandas matplotlib openpyxl jupyter
 jupyter notebook
 ```
 
-Abra os notebooks na pasta indicada acima. Para execução local, ajuste os caminhos dos datasets e substitua chamadas específicas do Google Colab, como `files.upload()`. Alguns exemplos antigos podem exigir adaptação para versões recentes de Pandas e Matplotlib. A execução integral não foi validada nesta revisão documental.
+Abra os notebooks na pasta indicada acima. Para execução local, ajuste os caminhos dos datasets e substitua chamadas específicas do Google Colab, como `files.upload()`. Alguns exemplos antigos podem exigir adaptação para versões recentes de Pandas e Matplotlib. 
 
 ## Créditos
 
