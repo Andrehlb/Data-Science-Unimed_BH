@@ -4,6 +4,43 @@
 
 Data analytics applied to commercial and operational performance, transforming sales records into financial indicators, trends and decision-support insights.
 
+## BI platform | Python → PostgreSQL → Metabase
+
+An executive view for clients and managers to track profitability, compare brands and investigate commercial and shipping performance. The [BI integration](bi/README.md) extends the original analysis with reproducible loading, advanced SQL and interactive exploration while preserving the course notebooks and spreadsheets.
+
+```mermaid
+flowchart LR
+    A[AdventureWorks.xlsx · 904 rows] --> B[Python + Pandas · validation]
+    B --> C[PostgreSQL · data and views]
+    C --> D[SQL · JOINs, CTEs and Window Functions]
+    C --> E[Metabase · KPIs and filters]
+    D --> F[Source reconciliation]
+```
+
+### Executive dashboard
+
+![Actual Metabase executive dashboard](assets/metabase/executive-overview.png)
+
+Four KPIs — revenue, cost, profit and margin — and four charts cover monthly performance, profit by brand, units by product and average days between sale and shipment. **Year** and **Brand** filters update all questions. Dashboard labels are in Portuguese; monetary values retain the educational dataset's original units.
+
+![Dashboard filtered to 2009 and Fabrikam](assets/metabase/filtered-2009-fabrikam.png)
+
+These images are actual browser screenshots captured with Chrome and Playwright. Follow the [local setup guide](bi/README.md), then open **http://localhost:3000/dashboard/2** for this installation. Fresh installations print their dashboard ID. GitHub hosts the source and screenshots; the authenticated dashboard runs locally.
+
+### Implementation and validation
+
+The loader preserves source precision with Python `Decimal` and PostgreSQL `NUMERIC(18,4)`, checks nulls, duplicates, dates, quantities and financial identities, and reconciles imported rows with Excel. A transaction prevents partial loads, and reruns replace the same dataset. Metabase uses a dedicated read-only login; local credentials are excluded from Git.
+
+The [SQL catalog](bi/queries.sql) covers JOINs, CTEs, subqueries, aggregations, `LAG`, `DENSE_RANK` and cumulative sums. [Test reports](bi/reports/README.md) record source validation, SQL execution, dashboard filter checks and browser automation. The [technical guide](bi/README.md) documents commands and design decisions.
+
+### Business value
+
+The complete dataset yields **5,984,606.14 revenue**, **2,486,783.05 cost**, **3,497,823.09 profit** and a **58.45% margin**. Fabrikam contributes **74.08% of profit**, supporting investigation of product and brand concentration. Profit declined **17.83% in 2009** compared with 2008; filters help examine each brand's contribution to the change.
+
+The solution connects original records, calculations and management indicators through a verifiable workflow, supporting performance reviews and further investigation. The educational 2008–2009 dataset does not establish causes or measure customer delivery time. Metabase application settings use a persistent H2 database in a local single-instance demonstration; production deployment has not been validated.
+
+---
+
 ## AdventureWorks | Business performance analytics
 
 ### Objective
@@ -81,7 +118,7 @@ The chart displays record frequency, not revenue.
 
 ## Technology stack
 
-Python, Pandas, Matplotlib, Jupyter Notebook, Google Colab, Excel, CSV, MySQL Workbench and Git.
+Python, Pandas, PostgreSQL, advanced SQL, Metabase, Docker Compose, Playwright, Chrome, Matplotlib, Jupyter Notebook, Google Colab, Excel, CSV, MySQL Workbench and Git.
 
 ## Getting started
 

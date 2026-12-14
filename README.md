@@ -4,6 +4,43 @@ PT-BR | [EN](README.en.md)
 
 Análise de dados aplicada ao desempenho comercial e operacional, com foco em transformar registros de vendas em indicadores financeiros, tendências de mercado e informações para tomada de decisão.
 
+## Plataforma de BI | Python → PostgreSQL → Metabase
+
+Uma visão executiva para clientes e gestores acompanharem rentabilidade, compararem marcas e investigarem variações comerciais e logísticas. A integração em [bi/](bi/README.md) amplia a análise original com carga reproduzível, SQL avançado e exploração interativa, mantendo os notebooks e as planilhas da formação.
+
+```mermaid
+flowchart LR
+    A[AdventureWorks.xlsx · 904 linhas] --> B[Python + Pandas · validação]
+    B --> C[PostgreSQL · dados e views]
+    C --> D[SQL · JOINs, CTEs e Window Functions]
+    C --> E[Metabase · KPIs e filtros]
+    D --> F[Reconciliação com a origem]
+```
+
+### Dashboard executivo
+
+![Dashboard executivo real no Metabase](assets/metabase/executive-overview.png)
+
+Quatro KPIs — receita, custo, lucro e margem — e quatro gráficos mostram evolução mensal, contribuição por marca, volume por produto e prazo médio entre venda e envio. Os filtros **Ano** e **Marca** atualizam todas as perguntas. Valores monetários seguem a unidade da base didática.
+
+![Dashboard filtrado: 2009 e Fabrikam](assets/metabase/filtered-2009-fabrikam.png)
+
+As imagens são capturas do Metabase em execução, geradas com Chrome e Playwright. Para explorar o dashboard autenticado, execute os comandos de [instalação local](bi/README.md) e abra **http://localhost:3000/dashboard/2** nesta instalação. Em uma instalação nova, o script informa o ID criado; o GitHub apresenta o código e as capturas.
+
+### Desenvolvimento e validação
+
+A carga preserva a precisão monetária original com `Decimal` e `NUMERIC(18,4)`, verifica valores ausentes, duplicidade, datas, quantidades e identidades financeiras e confirma as linhas importadas contra o Excel. O processo roda em uma transação e pode ser reexecutado. A conexão do Metabase usa um usuário exclusivo de leitura; credenciais locais ficam fora do Git.
+
+O catálogo de [consultas SQL](bi/queries.sql) inclui JOIN, CTE, subquery, agregações, `LAG`, `DENSE_RANK` e soma acumulada. Os [relatórios de testes](bi/reports/README.md) registram a reconciliação da origem, execução SQL, verificação dos filtros e automação de navegador. O [guia técnico](bi/README.md) detalha comandos e decisões.
+
+### Aplicação para o negócio
+
+A base completa consolida **receita de 5.984.606,14**, **custo de 2.486.783,05**, **lucro de 3.497.823,09** e **margem de 58,45%**. Fabrikam concentra **74,08% do lucro**, o que orienta a análise de dependência do mix. O lucro de 2009 caiu **17,83%** frente a 2008; os filtros permitem examinar a contribuição de cada marca para essa variação.
+
+A solução oferece um caminho verificável entre registro original, cálculo e indicador, útil para reuniões de desempenho e definição de próximas investigações. A base educacional de 2008–2009 não demonstra as causas das variações nem mede entrega ao cliente. A instância local usa H2 persistente para a configuração do Metabase e não representa uma implantação de produção.
+
+---
+
 ## AdventureWorks | Inteligência comercial e análise de desempenho
 
 ### Objetivo
@@ -95,7 +132,7 @@ Consolidar informações comerciais de cinco cidades para comparar receitas, aco
 
 Cinco planilhas Excel foram integradas com Pandas, usando `pd.concat`. O notebook apresenta conversão de tipos, técnicas de tratamento de dados ausentes, cálculo de receita, agregação por cidade e período e visualizações com Matplotlib.
 
-### Resultados comerciais
+### Desempenho comercial
 
 | Cidade | Receita |
 | :--- | ---: |
@@ -139,6 +176,10 @@ Modelo relacional em formato `.mwb`, disponível para inspeção no MySQL Workbe
 | :--- | :--- |
 | Python | Processamento e análise de dados |
 | Pandas | Integração, transformação e agregação |
+| PostgreSQL / SQL avançado | Consultas, views e reconciliação financeira |
+| Metabase | Dashboard executivo e filtros interativos |
+| Docker Compose | Ambiente local reproduzível e isolado |
+| Playwright / Chrome | Validação visual e capturas reais |
 | Matplotlib | Visualização de indicadores |
 | Jupyter Notebook / Google Colab | Desenvolvimento de análises |
 | Excel / CSV | Importação e exportação |
