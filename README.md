@@ -2,93 +2,164 @@
 
 PT-BR | [EN](README.en.md)
 
-Repositório de estudos e projetos práticos associados à formação em Data Science da Unimed-BH e Digital Innovation One (DIO). Reúne exercícios de programação, análise exploratória de dados (EDA), tratamento de bases tabulares, visualização de indicadores de negócio e modelagem relacional.
+Análise de dados aplicada ao desempenho comercial e operacional, com foco em transformar registros de vendas em indicadores financeiros, tendências de mercado e informações para tomada de decisão.
 
-## AdventureWorks | Análise exploratória de vendas
+## AdventureWorks | Inteligência comercial e análise de desempenho
 
-Análise exploratória de transações comerciais com foco em receitas, custos, lucros e prazos de envio.
+### Objetivo
 
-O processamento inclui leitura de planilhas Excel com Pandas, inspeção de tipos de dados e valores ausentes, cálculo de custos e lucros, agregação por ano, marca e produto, visualização de tendências e identificação de outliers no tempo de envio.
+Avaliar o desempenho das vendas, identificar os produtos e marcas que mais contribuem para os resultados financeiros e analisar a eficiência logística a partir dos prazos de envio.
 
-### Indicadores de vendas e logística
+### Desenvolvimento
 
-| Indicador | Resultado |
-| --- | ---: |
-| Registros analisados | 904 |
-| Colunas na base original | 16 |
-| Receita total | 5.984.606,14 |
-| Custo total | 2.486.783,05 |
-| Lucro total | 3.497.823,09 |
-| Tempo médio de envio por marca | 8,47 a 8,66 dias |
+A análise exploratória foi desenvolvida em Python, usando Pandas e Matplotlib. A base original contém 904 registros e 16 colunas. O processamento contempla inspeção de dados, verificação de valores ausentes, cálculo de custos e lucros, agregações por marca, produto e período, além de análise estatística dos prazos de envio.
 
-Valores monetários expressos na unidade da base didática original.
-
-[Notebook de análise exploratória](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Aula7_Analise_Exploratoria.ipynb) | [Dataset AdventureWorks](Cusro_Python_Pandas_Digital_Innovation-master/datasets/AdventureWorks.xlsx).
-
-O notebook também contém código para exportação dos dados tratados em CSV e gráficos de barras, séries temporais, histogramas e boxplots.
-
-## Consolidação e visualização de vendas regionais
-
-Consolidação de cinco bases de vendas referentes a Aracaju, Fortaleza, Natal, Recife e Salvador.
-
-As bases são integradas com `pd.concat`, com conversão de tipos, tratamento de valores ausentes, cálculo de receitas, agrupamento por cidade e período e visualização com Pandas e Matplotlib.
-
-O fluxo analítico apresenta indicadores de vendas e receitas por localização e período.
-
-[Notebook de visualização](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Pandas_Aula6_Visualizacao.ipynb) | [Bases de dados](Cusro_Python_Pandas_Digital_Innovation-master/datasets/).
-
-## Modelagem relacional | MySQL Workbench
-
-Artefato de modelagem de banco de dados relacional em formato `.mwb`, acompanhado de arquivo de backup. O modelo pode ser aberto no MySQL Workbench para inspeção.
-
-[Modelo Unimed.mwb](Unimed_MySQL_WorkBench/Unimed.mwb).
-
-## Tecnologias e competências
-
-| Tecnologia | Aplicação |
-| --- | --- |
-| Python | Programação e processamento de dados |
-| Pandas | Limpeza, transformação, agregação e análise de dados |
-| Matplotlib | Visualização de indicadores e distribuições |
-| Jupyter Notebook / Google Colab | Análises interativas e documentação |
-| Excel / CSV | Importação e exportação de dados |
-| MySQL Workbench | Modelagem relacional |
-| Git / GitHub | Versionamento de materiais e exercícios |
-
-## Conteúdo do curso
-
-Fundamentos de Python, tipos de dados, listas, tuplas, dicionários, condicionais, laços de repetição, manipulação de strings, Pandas, arquivos Excel, datas, visualização e análise exploratória.
-
-## Estrutura do repositório
-
-```text
-Data-Science-Unimed_BH/
-├── Cusro_Python_Pandas_Digital_Innovation-master/
-│   ├── Notebooks/
-│   ├── Slides/
-│   └── datasets/
-├── Unimed_BH/Python/
-├── Unimed_MySQL_WorkBench/
-├── assets/
-├── README.md
-└── README.en.md
+```mermaid
+flowchart LR
+    A[Base Excel] --> B[Inspeção e preparação]
+    B --> C[Cálculo de indicadores]
+    C --> D[Análise exploratória]
+    D --> E[Visualização e insights]
+    E --> F[Exportação CSV]
 ```
 
-## Como explorar os notebooks
+### Desempenho financeiro
+
+| Indicador | Total |
+| :--- | ---: |
+| Receita | 5.984.606,14 |
+| Custos | 2.486.783,05 |
+| Lucro | 3.497.823,09 |
+| Margem de lucro sobre receita | 58,45% |
+
+Valores monetários na unidade da base didática original. Margem calculada pela relação entre lucro e receita.
+
+#### Evolução do lucro
+
+| Ano | Lucro |
+| :--- | ---: |
+| 2008 | 1.920.077,71 |
+| 2009 | 1.577.745,38 |
+
+O lucro registrado em 2009 foi 17,83% inferior ao de 2008. A análise mensal permite investigar oscilações ao longo do período, sem atribuir causas não demonstradas pela base.
+
+![Evolução mensal do lucro em 2009](assets/charts/monthly-profit.png)
+
+#### Desempenho por marca
+
+| Marca | Lucro em 2008 | Lucro em 2009 |
+| :--- | ---: | ---: |
+| Adventure Works | 306.641,16 | 405.395,08 |
+| Contoso | 56.416,00 | 138.258,95 |
+| Fabrikam | 1.557.020,55 | 1.034.091,35 |
+
+Fabrikam apresentou o maior lucro nos dois anos, apesar da redução observada em 2009. Adventure Works e Contoso apresentaram crescimento no mesmo intervalo.
+
+![Lucro por marca em 2009](assets/charts/profit-by-brand.png)
+
+#### Volume de produtos vendidos
+
+![Quantidade vendida por produto](assets/charts/products-sold.png)
+
+A classificação por quantidade vendida permite identificar os produtos com maior volume comercial e apoiar avaliações de mix de produtos e planejamento de estoque.
+
+### Eficiência logística
+
+| Marca | Tempo médio de envio |
+| :--- | ---: |
+| Adventure Works | 8,66 dias |
+| Contoso | 8,47 dias |
+| Fabrikam | 8,51 dias |
+| Menor prazo observado na base | 4 dias |
+| Maior prazo observado na base | 20 dias |
+
+![Distribuição dos prazos de envio](assets/charts/shipping-boxplot.png)
+
+Os prazos médios por marca são próximos, mas a presença de registros com 20 dias indica a necessidade de investigar ocorrências de envio fora do padrão.
+
+### Conclusões
+
+A análise de 904 registros consolidou indicadores de receita, custo, lucro, desempenho por marca e prazo de envio. Os resultados permitem direcionar investigações sobre a redução do lucro, a concentração de resultados por marca e a variabilidade logística.
+
+[Notebook completo](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Aula7_Analise_Exploratoria.ipynb) | [Base AdventureWorks](Cusro_Python_Pandas_Digital_Innovation-master/datasets/AdventureWorks.xlsx)
+
+---
+
+## Vendas regionais | Análise de desempenho por cidade
+
+### Objetivo
+
+Consolidar informações comerciais de cinco cidades para comparar receitas, acompanhar o volume de produtos vendidos e identificar diferenças de desempenho regional.
+
+### Desenvolvimento
+
+Cinco planilhas Excel foram integradas com Pandas, usando `pd.concat`. O notebook apresenta conversão de tipos, técnicas de tratamento de dados ausentes, cálculo de receita, agregação por cidade e período e visualizações com Matplotlib.
+
+### Resultados comerciais
+
+| Cidade | Receita |
+| :--- | ---: |
+| Natal | 167.227,52 |
+| Recife | 51.936,51 |
+| Aracaju | 48.748,25 |
+| Salvador | 40.596,73 |
+| Fortaleza | 36.122,23 |
+| **Total** | **344.631,24** |
+
+Natal concentra aproximadamente 48,52% da receita consolidada, destacando-se como a cidade com maior contribuição financeira na base analisada.
+
+![Número de registros de vendas por cidade](assets/charts/regional-sales.png)
+
+O gráfico acima mostra a frequência de registros por cidade; a tabela apresenta receita, uma métrica distinta.
+
+### Evolução temporal
+
+| Ano | Receita |
+| :--- | ---: |
+| 2018 | 118.176,53 |
+| 2019 | 226.454,71 |
+
+![Quantidade de produtos vendidos por mês em 2019](assets/charts/monthly-products.png)
+
+A consolidação permite comparar resultados entre cidades e períodos, investigar sazonalidade e identificar oportunidades de aprofundamento da análise comercial.
+
+[Notebook completo](Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/Pandas_Aula6_Visualizacao.ipynb) | [Bases de dados](Cusro_Python_Pandas_Digital_Innovation-master/datasets/)
+
+---
+
+## Modelagem de dados | MySQL Workbench
+
+Modelo relacional em formato `.mwb`, disponível para inspeção no MySQL Workbench.
+
+[Abrir modelo Unimed](Unimed_MySQL_WorkBench/Unimed.mwb)
+
+## Tecnologias
+
+| Tecnologia | Aplicação |
+| :--- | :--- |
+| Python | Processamento e análise de dados |
+| Pandas | Integração, transformação e agregação |
+| Matplotlib | Visualização de indicadores |
+| Jupyter Notebook / Google Colab | Desenvolvimento de análises |
+| Excel / CSV | Importação e exportação |
+| MySQL Workbench | Modelagem relacional |
+| Git / GitHub | Versionamento |
+
+## Execução local
 
 ```bash
 git clone https://github.com/Andrehlb/Data-Science-Unimed_BH.git
 cd Data-Science-Unimed_BH
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install pandas matplotlib openpyxl jupyter
+python -m pip install pandas matplotlib openpyxl notebook
 jupyter notebook
 ```
 
-Abra os notebooks na pasta indicada acima. Para execução local, ajuste os caminhos dos datasets e substitua chamadas específicas do Google Colab, como `files.upload()`. Alguns exemplos antigos podem exigir adaptação para versões recentes de Pandas e Matplotlib. 
+Os notebooks estão em `Cusro_Python_Pandas_Digital_Innovation-master/Notebooks/`. Para execução local, ajuste os caminhos dos datasets e as chamadas específicas do Google Colab. Exemplos antigos podem exigir ajustes de compatibilidade com versões recentes das bibliotecas.
 
-## Créditos
+## Formação e créditos
 
-André Luiz Barbosa | [GitHub](https://github.com/Andrehlb) | [LinkedIn](https://www.linkedin.com/in/andrehlb/)
+Estudos e projetos práticos associados à formação em Data Science da Unimed-BH e Digital Innovation One (DIO), com materiais didáticos preservados. Os indicadores apresentados são resultados das bases educacionais, e os gráficos foram extraídos dos notebooks versionados.
 
-Materiais educacionais do curso de Python e Pandas da Digital Innovation One (DIO), preservados com sua identificação original.
+**André Luiz Barbosa** | [GitHub](https://github.com/Andrehlb) | [LinkedIn](https://www.linkedin.com/in/andrehlb/)
